@@ -1,0 +1,23 @@
+{
+  "episodes": 500000,
+  "alpha": 0.1,
+  "gamma": 0.9,
+  "epsilon_start": 1.0,
+  "epsilon_end": 0.05,
+  "evaluation": {
+    "avg_food": 16.07,
+    "avg_reward": -10.0,
+    "avg_steps": 104.05,
+    "max_food": 223,
+    "deaths": 200,
+    "timeouts": 0
+  },
+  "random_baseline": {
+    "avg_food": 0.165,
+    "avg_reward": -9.9,
+    "avg_steps": 12.165,
+    "max_food": 40,
+    "deaths": 196,
+    "timeouts": 4
+  }
+}
